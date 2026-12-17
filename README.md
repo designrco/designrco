@@ -176,23 +176,6 @@
 
 ---
 
-<h2 align="center">📊 آمار گیت‌هاب</h2>
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=designrco&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=designrco&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&border_radius=12" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=designrco&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=designrco&theme=tokyo-night&hide_border=true&area=true&radius=12" alt="Activity Graph" width="100%" />
-</p>
-
----
-
 <div dir="rtl" align="center">
 
 ## 🌍 ارتباط با من
