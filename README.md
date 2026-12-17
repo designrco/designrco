@@ -1,7 +1,7 @@
 <!-- Profile README — Mohammad Sajjad Bahonar (Saji) -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:7c3aed&height=200&section=header&text=Mohammad%20Sajjad%20Bahonar&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Saji%20%E2%80%A2%20Full-Stack%20.NET%20%26%20Android%20Developer&descAlignY=60&descSize=18&animation=fadeIn" alt="Mohammad Sajjad Bahonar" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:7c3aed&height=200&section=header&text=Seji&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Saji%20%E2%80%A2%20Full-Stack%20.NET%20%26%20Android%20Developer&descAlignY=60&descSize=18&animation=fadeIn" alt="Mohammad Sajjad Bahonar" width="100%" />
 </p>
 
 <p align="center">
