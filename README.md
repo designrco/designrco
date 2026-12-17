@@ -18,7 +18,7 @@
 
 ## 👨‍💻 درباره‌ی من
 
-سلام! من **محمد سجاد باهنر** هستم؛ دوستانم من رو **سجی** صدا می‌زنن 😄
+سلام! من **سجی** هستم؛ دوستانم من رو **سجی** صدا می‌زنن 😄
 
 توسعه‌دهنده‌ی **Full-Stack** با تمرکز روی اکوسیستم **.NET** و توسعه‌ی **اندروید**. محصولات رو از صفر تا انتشار خودم می‌سازم: از طراحی دیتابیس و API، پنل مدیریت و رابط کاربری وب، تا اپلیکیشن موبایل، ربات تلگرام، سرویس‌های پس‌زمینه و زیرساخت سرور و شبکه.
 
@@ -173,27 +173,6 @@
   <img src="https://img.shields.io/badge/IMDb%20Data%20+%20AI-F5C518?style=flat-square&logo=imdb&logoColor=white" alt="IMDb Data + AI" />
   <img src="https://img.shields.io/badge/Web%20Scraping-43B02A?style=flat-square&logo=selenium&logoColor=white" alt="Web Scraping" />
 </p>
-
----
-
-<div dir="rtl" align="right">
-
-## 🚀 پروژه‌ها و محصولات
-
-| محصول | توضیح | تکنولوژی |
-| :-- | :-- | :-- |
-| 🛡️ **Yooz VPN Platform** | پلتفرم کامل فروش و مدیریت VPN: سایت و پنل کاربری، پنل نمایندگی، سیستم رفرال، پرداخت آنلاین و ربات تلگرام | ASP.NET Core 9، ASP.NET MVC، EF، SQL Server، Hangfire، Telegram.Bot |
-| 📱 **Yooz Android** | اپلیکیشن اندروید VPN با هسته‌ی اختصاصی Go بر پایه‌ی Xray-core و CI روی GitHub Actions | Kotlin، Jetpack Compose، Go، Gradle |
-| 🍽️ **Menu Online SaaS** | سامانه‌ی منوی آنلاین رستوران و کافه با QR Code، خروجی اکسل و API امن | ASP.NET Core 9، JWT، Redis، Docker، xUnit |
-| 🔍 **SEO CMS** | سیستم مدیریت محتوای سئو محور با پنل مدیریت و ارسال ایمیل | ASP.NET Core 9، MailKit، EF Core |
-| 🎬 **YoozMovie** | پلتفرم فیلم و سریال با CMS، کنسول جمع‌آوری محتوا، GeoIP و ابزار هوش مصنوعی | ASP.NET MVC، EF6، MaxMind، C# |
-| 📨 **SMS Services** | پلتفرم فروش شماره‌ی مجازی با تیکتینگ، لاگ و اتصال به سرویس‌های خارجی | ASP.NET MVC، EF6، RestSharp |
-| 💳 **DigiCard** | فروشگاه کارت دیجیتال با درگاه پرداخت و OData API | ASP.NET MVC، OData، Zibal |
-| 🧰 **Server Tools** | سرویس‌های مانیتورینگ انقضای سرورها، بکاپ X-UI و نوتیفیکیشن تلگرامی | C#، Dapper، Telegram.Bot |
-| 📸 **Instagram Scraper** | ابزار جمع‌آوری داده با مرورگر خودکار و ذخیره‌سازی محلی | .NET 10، Selenium، SQLite |
-| 🌐 **Network Setup** | اسکریپت‌ها و مستندات تانلینگ، MikroTik و WireGuard | Bash، Python، PHP |
-
-</div>
 
 ---
 
