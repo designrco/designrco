@@ -1,12 +1,12 @@
-<!-- Profile README — Mohammad Sajjad Bahonar (Saji) -->
+<!-- Profile README — (Seji) -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:7c3aed&height=200&section=header&text=Seji&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Saji%20%E2%80%A2%20Full-Stack%20.NET%20%26%20Android%20Developer&descAlignY=60&descSize=18&animation=fadeIn" alt="Seji" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:7c3aed&height=200&section=header&text=Seji&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Seji%20%E2%80%A2%20Full-Stack%20.NET%20%26%20Android%20Developer&descAlignY=60&descSize=18&animation=fadeIn" alt="Seji" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://github.com/designrco">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=7C3AED&center=true&vCenter=true&width=620&lines=Hi+%F0%9F%91%8B+I'm+Saji+(Mohammad+Sajjad+Bahonar);Full-Stack+Developer+%E2%80%A2+ASP.NET+Core+%26+C%23;Android+Developer+%E2%80%A2+Kotlin+%26+Jetpack+Compose;Networking+%E2%80%A2+VPN+Infrastructure+%E2%80%A2+Linux;Building+SaaS+products+end-to-end+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=7C3AED&center=true&vCenter=true&width=620&lines=Hi+%F0%9F%91%8B+I'm+Saji+;Full-Stack+Developer+%E2%80%A2+ASP.NET+Core+%26+C%23;Android+Developer+%E2%80%A2+Kotlin+%26+Jetpack+Compose;Networking+%E2%80%A2+VPN+Infrastructure+%E2%80%A2+Linux;Building+SaaS+products+end-to-end+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </p>
 
